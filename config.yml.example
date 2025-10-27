@@ -1,0 +1,17 @@
+# Example configuration for get_new_episodes
+# Copy this to config.yml and customize for your needs
+
+# Local TV library configuration
+library:
+  # Path to your TV shows directory
+  path: "/mnt/raid0/media/tv"
+
+  # Optional: Manual mapping of show names to TVMaze IDs
+  # Use this if the automatic search doesn't find the correct show
+  tvmaze_mapping:
+    "The Diplomat": 68919
+    # "Local Show Name": tvmaze_id
+    # Find IDs at https://www.tvmaze.com/shows/{id}/show-name
+
+# TVMaze API configuration (usually no config needed)
+tvmaze: {}
