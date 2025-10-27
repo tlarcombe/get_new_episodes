@@ -2,6 +2,9 @@
 
 Scan your local TV library and identify missing episodes by comparing against TVMaze database.
 
+[![GitHub](https://img.shields.io/badge/GitHub-get_new_episodes-blue?logo=github)](https://github.com/tlarcombe/get_new_episodes)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 ## Features
 
 - **Library scanning**: Automatically discovers TV shows and episodes in your local library
@@ -15,7 +18,11 @@ Scan your local TV library and identify missing episodes by comparing against TV
 
 ## Installation
 
-1. **Clone or download this repository**
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/tlarcombe/get_new_episodes.git
+   cd get_new_episodes
+   ```
 
 2. **Run the setup script**:
    ```bash
